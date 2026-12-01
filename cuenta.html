@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f6f5f1">
+  <title>Mi cuenta | MurciaGram</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script type="module" src="js/account.js"></script>
+</head>
+<body class="auth-body account-body">
+  <header class="site-header auth-header">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Murcia<span class="brand-accent">Gram</span></span></a>
+    <a class="back-link" href="index.html">← Volver a explorar</a>
+  </header>
+  <main class="account-main">
+    <section class="account-card">
+      <p class="eyebrow">TU ESPACIO PERSONAL</p>
+      <h1>Mi cuenta<span>.</span></h1>
+      <p class="account-lead">Tu perfil de MurciaGram y los accesos recientes.</p>
+      <div id="account-status" class="form-status" role="status" aria-live="polite">Comprobando tu sesión…</div>
+      <div id="profile-details" class="profile-details" hidden></div>
+      <section id="access-section" class="access-section" hidden>
+        <h2>Últimos accesos</h2>
+        <ol id="access-list" class="access-list"></ol>
+      </section>
+      <button id="logout-button" class="submit-button logout-button" type="button" hidden>Cerrar sesión <span aria-hidden="true">↗</span></button>
+    </section>
+  </main>
+  <footer class="auth-footer"><span>© 2026 MurciaGram</span><span>Inspiración para descubrir lo nuestro.</span></footer>
+</body>
+</html>

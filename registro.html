@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Crea tu cuenta de MurciaGram y guarda tus lugares favoritos de la Región de Murcia.">
+  <meta name="theme-color" content="#f6f5f1">
+  <title>Crear cuenta | MurciaGram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script type="module" src="js/register.js"></script>
+</head>
+<body class="auth-body">
+  <header class="site-header auth-header">
+    <a class="brand" href="index.html" aria-label="MurciaGram, página principal"><span class="brand-mark">M</span><span>Murcia<span class="brand-accent">Gram</span></span></a>
+    <a class="back-link" href="index.html">← Volver a explorar</a>
+  </header>
+  <main class="auth-layout">
+    <aside class="auth-story" aria-label="Inspiración MurciaGram">
+      <div class="story-photo"></div>
+      <div class="story-content">
+        <p class="eyebrow">TU REGIÓN. TUS DESCUBRIMIENTOS.</p>
+        <h1>Guarda los lugares que <em>te hacen sentir.</em></h1>
+        <p>Crea tu espacio para coleccionar rincones, planear escapadas y compartir el encanto de Murcia.</p>
+        <div class="story-signature"><span class="signature-dot"></span> Una comunidad que descubre lo nuestro</div>
+      </div>
+    </aside>
+
+    <section class="auth-panel" aria-labelledby="form-title">
+      <div class="form-heading">
+        <p class="eyebrow">BIENVENIDO A MURCIAGRAM</p>
+        <h2 id="form-title">Crea tu cuenta<span>.</span></h2>
+        <p>Completa tus datos para empezar a guardar inspiración.</p>
+      </div>
+      <form id="register-form" class="auth-form" novalidate>
+        <div class="field-row">
+          <div class="field"><label for="firstName">Nombre</label><input id="firstName" name="firstName" autocomplete="given-name" placeholder="Tu nombre" required minlength="2" maxlength="60"><small class="field-error" id="firstName-error"></small></div>
+          <div class="field"><label for="lastName">Apellidos</label><input id="lastName" name="lastName" autocomplete="family-name" placeholder="Tus apellidos" required minlength="2" maxlength="100"><small class="field-error" id="lastName-error"></small></div>
+        </div>
+        <div class="field"><label for="email">Correo electrónico</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">✉</span><input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@ejemplo.com" required maxlength="254"></div><small class="field-error" id="email-error"></small></div>
+        <div class="field-row">
+          <div class="field"><label for="password">Contraseña</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">⌑</span><input id="password" name="password" type="password" autocomplete="new-password" placeholder="Mínimo 8 caracteres" required minlength="8"><button class="password-toggle" type="button" data-toggle-password="password" aria-label="Mostrar contraseña" aria-pressed="false">◉</button></div><small class="field-hint">Usa 8 caracteres como mínimo, con letras y números.</small><small class="field-error" id="password-error"></small></div>
+          <div class="field"><label for="confirmPassword">Repite la contraseña</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">⌑</span><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Vuelve a escribirla" required minlength="8"><button class="password-toggle" type="button" data-toggle-password="confirmPassword" aria-label="Mostrar confirmación" aria-pressed="false">◉</button></div><small class="field-error" id="confirmPassword-error"></small></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="birthDate">Fecha de nacimiento</label><input id="birthDate" name="birthDate" type="date" autocomplete="bday" required><small class="field-error" id="birthDate-error"></small></div>
+          <div class="field"><label for="address">Dirección postal</label><input id="address" name="address" autocomplete="street-address" placeholder="Calle y número" required maxlength="160"><small class="field-error" id="address-error"></small></div>
+        </div>
+        <label class="consent-row" for="privacyConsent"><input id="privacyConsent" name="privacyConsent" type="checkbox" required><span>He leído la <a href="privacidad.html" target="_blank" rel="noopener">información de privacidad</a> y acepto el tratamiento de mis datos para gestionar mi cuenta.</span></label>
+        <small class="field-error consent-error" id="privacyConsent-error"></small>
+        <p class="privacy-short">Tus datos de perfil se guardan en Firestore. La contraseña la gestiona Firebase Authentication y nunca se almacena en nuestra base de datos.</p>
+        <button class="submit-button" type="submit"><span class="button-label">Crear cuenta</span><span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="register-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="switch-auth">¿Ya tienes una cuenta? <a href="login.html">Inicia sesión</a></p>
+    </section>
+  </main>
+  <footer class="auth-footer"><span>© 2026 MurciaGram</span><span>Inspiración para descubrir lo nuestro.</span></footer>
+</body>
+</html>

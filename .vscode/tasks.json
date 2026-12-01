@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "MurciaGram: optimizar imágenes",
+      "type": "shell",
+      "command": "bash",
+      "args": ["${workspaceFolder}/scripts/optimizar-imagenes.sh"],
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": false },
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true }
+    }
+  ]
+}
